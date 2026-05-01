@@ -1,6 +1,6 @@
 ﻿spring:
   application:
-    name: broker-identity-api
+    name: trading-broker-identity
 
   datasource:
     url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/broker_identity_db?createDatabaseIfNotExist=true&serverTimezone=UTC

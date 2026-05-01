@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Ignorar configurações locais sensíveis (adicione isto)
+*.local.json
+settings.local.json
+
+# Se a pasta .claude for puramente pessoal e não contiver contexto do projeto, ignore-a:
+.claude/
