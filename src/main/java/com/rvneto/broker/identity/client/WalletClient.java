@@ -10,7 +10,7 @@ import java.math.BigDecimal;
 @FeignClient(name = "walletClient", url = "${app.services.wallet-url}")
 public interface WalletClient {
 
-    @PostMapping("/api/v1/wallet/{userId}/deposit")
+    @PostMapping("/api/v1/wallets/{userId}/deposit")
     void createAccount(@PathVariable String userId,
                        @RequestParam BigDecimal amount);
 }
